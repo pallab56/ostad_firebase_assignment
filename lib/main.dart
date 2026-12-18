@@ -25,6 +25,7 @@ class MyApp extends StatelessWidget {
           BlocProvider(create: (_) => SignUpBloc()),
         ],
         child: MaterialApp(
+          debugShowCheckedModeBanner: false,
           title: 'Flutter Demo',
           theme: ThemeData(
             scaffoldBackgroundColor: Colors.grey.shade100,
